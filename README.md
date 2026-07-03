@@ -162,3 +162,4 @@ Both support Python + `requirements.txt` autodeploy. Set the `GROQ_API_KEY` envi
 - Only recommends assessments present in `catalog.json`
 - URL validator strips any hallucinated URLs before responding
 - Refuses: general hiring advice, legal questions, salary questions, prompt injection attempts
+testing yolo 
